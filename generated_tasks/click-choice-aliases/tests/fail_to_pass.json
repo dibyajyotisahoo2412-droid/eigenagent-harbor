@@ -1,0 +1,4 @@
+[
+  "tests/test_feature.py::test_choice_aliases_resolve_to_canonical",
+  "tests/test_feature.py::test_choice_alias_unknown_target_raises"
+]

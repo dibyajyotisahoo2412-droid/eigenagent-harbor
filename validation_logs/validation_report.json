@@ -1,0 +1,62 @@
+[
+  {
+    "task_id": "click-choice-aliases",
+    "execution_mode": "local-isolated-sandbox",
+    "gate_1_nop_fail": true,
+    "nop_reward": 0.0,
+    "gate_2_oracle_pass": true,
+    "oracle_reward": 1.0,
+    "gate_3_regression_pass": true,
+    "regression_summary": "2543 passed, 109 skipped, 31000 deselected, 1 xfailed in 5.71s",
+    "duration_sec": 9.8,
+    "overall_valid": true
+  },
+  {
+    "task_id": "click-context-breadcrumb",
+    "execution_mode": "local-isolated-sandbox",
+    "gate_1_nop_fail": true,
+    "nop_reward": 0.0,
+    "gate_2_oracle_pass": true,
+    "oracle_reward": 1.0,
+    "gate_3_regression_pass": true,
+    "regression_summary": "2543 passed, 109 skipped, 31000 deselected, 1 xfailed in 5.54s",
+    "duration_sec": 8.4,
+    "overall_valid": true
+  },
+  {
+    "task_id": "click-envvar-prefix-order",
+    "execution_mode": "local-isolated-sandbox",
+    "gate_1_nop_fail": true,
+    "nop_reward": 0.0,
+    "gate_2_oracle_pass": true,
+    "oracle_reward": 1.0,
+    "gate_3_regression_pass": true,
+    "regression_summary": "2543 passed, 109 skipped, 31000 deselected, 1 xfailed in 5.23s",
+    "duration_sec": 8.02,
+    "overall_valid": true
+  },
+  {
+    "task_id": "click-intrange-step",
+    "execution_mode": "local-isolated-sandbox",
+    "gate_1_nop_fail": true,
+    "nop_reward": 0.0,
+    "gate_2_oracle_pass": true,
+    "oracle_reward": 1.0,
+    "gate_3_regression_pass": true,
+    "regression_summary": "2543 passed, 109 skipped, 31000 deselected, 1 xfailed in 5.31s",
+    "duration_sec": 8.03,
+    "overall_valid": true
+  },
+  {
+    "task_id": "click-option-mutex",
+    "execution_mode": "local-isolated-sandbox",
+    "gate_1_nop_fail": true,
+    "nop_reward": 0.0,
+    "gate_2_oracle_pass": true,
+    "oracle_reward": 1.0,
+    "gate_3_regression_pass": true,
+    "regression_summary": "2543 passed, 109 skipped, 31000 deselected, 1 xfailed in 5.21s",
+    "duration_sec": 8.04,
+    "overall_valid": true
+  }
+]

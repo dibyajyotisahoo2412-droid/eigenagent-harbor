@@ -1,0 +1,4 @@
+[
+  "tests/test_feature.py::test_mutually_exclusive_flags_conflict",
+  "tests/test_feature.py::test_mutually_exclusive_ignores_static_defaults"
+]

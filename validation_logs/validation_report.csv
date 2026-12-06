@@ -1,0 +1,6 @@
+task_id,execution_mode,gate_1_nop_fail,nop_reward,gate_2_oracle_pass,oracle_reward,gate_3_regression_pass,regression_summary,duration_sec,overall_valid
+click-choice-aliases,local-isolated-sandbox,True,0.0,True,1.0,True,"2543 passed, 109 skipped, 31000 deselected, 1 xfailed in 5.71s",9.8,True
+click-context-breadcrumb,local-isolated-sandbox,True,0.0,True,1.0,True,"2543 passed, 109 skipped, 31000 deselected, 1 xfailed in 5.54s",8.4,True
+click-envvar-prefix-order,local-isolated-sandbox,True,0.0,True,1.0,True,"2543 passed, 109 skipped, 31000 deselected, 1 xfailed in 5.23s",8.02,True
+click-intrange-step,local-isolated-sandbox,True,0.0,True,1.0,True,"2543 passed, 109 skipped, 31000 deselected, 1 xfailed in 5.31s",8.03,True
+click-option-mutex,local-isolated-sandbox,True,0.0,True,1.0,True,"2543 passed, 109 skipped, 31000 deselected, 1 xfailed in 5.21s",8.04,True

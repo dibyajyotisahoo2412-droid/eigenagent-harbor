@@ -1,0 +1,32 @@
+[
+  {
+    "task_id": "click-intrange-step",
+    "mutated_file": "src/click/types.py",
+    "mutant_killed": true,
+    "gate_4_reward": 0.0
+  },
+  {
+    "task_id": "click-option-mutex",
+    "mutated_file": "src/click/core.py",
+    "mutant_killed": true,
+    "gate_4_reward": 0.0
+  },
+  {
+    "task_id": "click-choice-aliases",
+    "mutated_file": "src/click/types.py",
+    "mutant_killed": true,
+    "gate_4_reward": 0.0
+  },
+  {
+    "task_id": "click-context-breadcrumb",
+    "mutated_file": "src/click/core.py",
+    "mutant_killed": true,
+    "gate_4_reward": 0.0
+  },
+  {
+    "task_id": "click-envvar-prefix-order",
+    "mutated_file": "src/click/core.py",
+    "mutant_killed": true,
+    "gate_4_reward": 0.0
+  }
+]

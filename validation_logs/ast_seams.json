@@ -1,0 +1,2938 @@
+[
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "ParamTypeInfoDict",
+    "lineno": 60,
+    "end_lineno": 62,
+    "docstring": "",
+    "methods": []
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "ParamType",
+    "lineno": 65,
+    "end_lineno": 239,
+    "docstring": "Represents the type of a parameter. Validates and converts values\nfrom the command line or Python into the correct type.\n\nTo implement a custom type, subclass and implement at least the\nfollowing:\n\n- ",
+    "methods": [
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self"
+        ],
+        "lineno": 122,
+        "end_lineno": 141
+      },
+      {
+        "name": "__call__",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 144,
+        "end_lineno": 149
+      },
+      {
+        "name": "__call__",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 152,
+        "end_lineno": 157
+      },
+      {
+        "name": "__call__",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 159,
+        "end_lineno": 167
+      },
+      {
+        "name": "get_metavar",
+        "args": [
+          "self",
+          "param",
+          "ctx"
+        ],
+        "lineno": 169,
+        "end_lineno": 170
+      },
+      {
+        "name": "get_missing_message",
+        "args": [
+          "self",
+          "param",
+          "ctx"
+        ],
+        "lineno": 172,
+        "end_lineno": 177
+      },
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 179,
+        "end_lineno": 203
+      },
+      {
+        "name": "split_envvar_value",
+        "args": [
+          "self",
+          "rv"
+        ],
+        "lineno": 205,
+        "end_lineno": 213
+      },
+      {
+        "name": "fail",
+        "args": [
+          "self",
+          "message",
+          "param",
+          "ctx"
+        ],
+        "lineno": 215,
+        "end_lineno": 222
+      },
+      {
+        "name": "shell_complete",
+        "args": [
+          "self",
+          "ctx",
+          "param",
+          "incomplete"
+        ],
+        "lineno": 224,
+        "end_lineno": 239
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "CompositeParamType",
+    "lineno": 242,
+    "end_lineno": 247,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "arity",
+        "args": [
+          "self"
+        ],
+        "lineno": 247,
+        "end_lineno": 247
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "FuncParamTypeInfoDict",
+    "lineno": 250,
+    "end_lineno": 251,
+    "docstring": "",
+    "methods": []
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "FuncParamType",
+    "lineno": 254,
+    "end_lineno": 279,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "func"
+        ],
+        "lineno": 258,
+        "end_lineno": 260
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self"
+        ],
+        "lineno": 262,
+        "end_lineno": 263
+      },
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 265,
+        "end_lineno": 279
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "UnprocessedParamType",
+    "lineno": 282,
+    "end_lineno": 291,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 285,
+        "end_lineno": 288
+      },
+      {
+        "name": "__repr__",
+        "args": [
+          "self"
+        ],
+        "lineno": 290,
+        "end_lineno": 291
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "StringParamType",
+    "lineno": 294,
+    "end_lineno": 316,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 297,
+        "end_lineno": 313
+      },
+      {
+        "name": "__repr__",
+        "args": [
+          "self"
+        ],
+        "lineno": 315,
+        "end_lineno": 316
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "ChoiceInfoDict",
+    "lineno": 319,
+    "end_lineno": 321,
+    "docstring": "",
+    "methods": []
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "Choice",
+    "lineno": 324,
+    "end_lineno": 497,
+    "docstring": "The choice type allows a value to be checked against a fixed set\nof supported values.\n\nYou may pass any iterable value which will be converted to a tuple\nand thus will only be iterated once.\n\nThe resu",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "choices",
+          "case_sensitive"
+        ],
+        "lineno": 357,
+        "end_lineno": 361
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self"
+        ],
+        "lineno": 363,
+        "end_lineno": 368
+      },
+      {
+        "name": "_normalized_mapping",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 370,
+        "end_lineno": 386
+      },
+      {
+        "name": "normalize_choice",
+        "args": [
+          "self",
+          "choice",
+          "ctx"
+        ],
+        "lineno": 388,
+        "end_lineno": 406
+      },
+      {
+        "name": "get_metavar",
+        "args": [
+          "self",
+          "param",
+          "ctx"
+        ],
+        "lineno": 408,
+        "end_lineno": 424
+      },
+      {
+        "name": "get_missing_message",
+        "args": [
+          "self",
+          "param",
+          "ctx"
+        ],
+        "lineno": 426,
+        "end_lineno": 434
+      },
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 436,
+        "end_lineno": 458
+      },
+      {
+        "name": "get_invalid_choice_message",
+        "args": [
+          "self",
+          "value",
+          "ctx"
+        ],
+        "lineno": 460,
+        "end_lineno": 472
+      },
+      {
+        "name": "__repr__",
+        "args": [
+          "self"
+        ],
+        "lineno": 474,
+        "end_lineno": 475
+      },
+      {
+        "name": "shell_complete",
+        "args": [
+          "self",
+          "ctx",
+          "param",
+          "incomplete"
+        ],
+        "lineno": 477,
+        "end_lineno": 497
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "DateTimeInfoDict",
+    "lineno": 500,
+    "end_lineno": 501,
+    "docstring": "",
+    "methods": []
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "DateTime",
+    "lineno": 504,
+    "end_lineno": 572,
+    "docstring": "The DateTime type converts date strings into `datetime` objects.\n\nThe format strings which are checked are configurable, but default to some\ncommon (non-timezone aware) ISO 8601 formats.\n\nWhen specify",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "formats"
+        ],
+        "lineno": 529,
+        "end_lineno": 534
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self"
+        ],
+        "lineno": 536,
+        "end_lineno": 537
+      },
+      {
+        "name": "get_metavar",
+        "args": [
+          "self",
+          "param",
+          "ctx"
+        ],
+        "lineno": 539,
+        "end_lineno": 540
+      },
+      {
+        "name": "_try_to_convert_date",
+        "args": [
+          "self",
+          "value",
+          "format"
+        ],
+        "lineno": 542,
+        "end_lineno": 546
+      },
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 548,
+        "end_lineno": 569
+      },
+      {
+        "name": "__repr__",
+        "args": [
+          "self"
+        ],
+        "lineno": 571,
+        "end_lineno": 572
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "_NumberParamTypeBase",
+    "lineno": 575,
+    "end_lineno": 592,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 580,
+        "end_lineno": 592
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "NumberRangeInfoDict",
+    "lineno": 595,
+    "end_lineno": 600,
+    "docstring": "",
+    "methods": []
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "_NumberRangeBase",
+    "lineno": 603,
+    "end_lineno": 704,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "min",
+          "max",
+          "min_open",
+          "max_open",
+          "clamp"
+        ],
+        "lineno": 613,
+        "end_lineno": 625
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self"
+        ],
+        "lineno": 627,
+        "end_lineno": 635
+      },
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 637,
+        "end_lineno": 668
+      },
+      {
+        "name": "_clamp",
+        "args": [
+          "self",
+          "bound",
+          "dir",
+          "open"
+        ],
+        "lineno": 671,
+        "end_lineno": 686
+      },
+      {
+        "name": "_describe_range",
+        "args": [
+          "self"
+        ],
+        "lineno": 688,
+        "end_lineno": 700
+      },
+      {
+        "name": "__repr__",
+        "args": [
+          "self"
+        ],
+        "lineno": 702,
+        "end_lineno": 704
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "IntParamType",
+    "lineno": 707,
+    "end_lineno": 712,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "__repr__",
+        "args": [
+          "self"
+        ],
+        "lineno": 711,
+        "end_lineno": 712
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "IntRange",
+    "lineno": 715,
+    "end_lineno": 736,
+    "docstring": "Restrict an :data:`click.INT` value to a range of accepted\nvalues. See :ref:`ranges`.\n\nIf ``min`` or ``max`` are not passed, any value is accepted in that\ndirection. If ``min_open`` or ``max_open`` ar",
+    "methods": [
+      {
+        "name": "_clamp",
+        "args": [
+          "self",
+          "bound",
+          "dir",
+          "open"
+        ],
+        "lineno": 732,
+        "end_lineno": 736
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "FloatParamType",
+    "lineno": 739,
+    "end_lineno": 744,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "__repr__",
+        "args": [
+          "self"
+        ],
+        "lineno": 743,
+        "end_lineno": 744
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "FloatRange",
+    "lineno": 747,
+    "end_lineno": 787,
+    "docstring": "Restrict a :data:`click.FLOAT` value to a range of accepted\nvalues. See :ref:`ranges`.\n\nIf ``min`` or ``max`` are not passed, any value is accepted in that\ndirection. If ``min_open`` or ``max_open`` a",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "min",
+          "max",
+          "min_open",
+          "max_open",
+          "clamp"
+        ],
+        "lineno": 765,
+        "end_lineno": 778
+      },
+      {
+        "name": "_clamp",
+        "args": [
+          "self",
+          "bound",
+          "dir",
+          "open"
+        ],
+        "lineno": 780,
+        "end_lineno": 787
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "BoolParamType",
+    "lineno": 790,
+    "end_lineno": 856,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "str_to_bool",
+        "args": [
+          "value"
+        ],
+        "lineno": 827,
+        "end_lineno": 839
+      },
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 841,
+        "end_lineno": 853
+      },
+      {
+        "name": "__repr__",
+        "args": [
+          "self"
+        ],
+        "lineno": 855,
+        "end_lineno": 856
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "UUIDParameterType",
+    "lineno": 859,
+    "end_lineno": 878,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 862,
+        "end_lineno": 875
+      },
+      {
+        "name": "__repr__",
+        "args": [
+          "self"
+        ],
+        "lineno": 877,
+        "end_lineno": 878
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "FileInfoDict",
+    "lineno": 881,
+    "end_lineno": 883,
+    "docstring": "",
+    "methods": []
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "File",
+    "lineno": 886,
+    "end_lineno": 1014,
+    "docstring": "Declares a parameter to be a file for reading or writing.  The file\nis automatically closed once the context tears down (after the command\nfinished working).\n\nFiles can be opened for reading or writin",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "mode",
+          "encoding",
+          "errors",
+          "lazy",
+          "atomic"
+        ],
+        "lineno": 925,
+        "end_lineno": 937
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self"
+        ],
+        "lineno": 939,
+        "end_lineno": 944
+      },
+      {
+        "name": "resolve_lazy_flag",
+        "args": [
+          "self",
+          "value"
+        ],
+        "lineno": 946,
+        "end_lineno": 953
+      },
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 955,
+        "end_lineno": 998
+      },
+      {
+        "name": "shell_complete",
+        "args": [
+          "self",
+          "ctx",
+          "param",
+          "incomplete"
+        ],
+        "lineno": 1000,
+        "end_lineno": 1014
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "PathInfoDict",
+    "lineno": 1021,
+    "end_lineno": 1027,
+    "docstring": "",
+    "methods": []
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "Path",
+    "lineno": 1030,
+    "end_lineno": 1222,
+    "docstring": "The ``Path`` type is similar to the :class:`File` type, but\nreturns the filename instead of an open file. Various checks can be\nenabled to validate the type of file and permissions.\n\n:param exists: Th",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "exists",
+          "file_okay",
+          "dir_okay",
+          "writable",
+          "readable",
+          "resolve_path",
+          "allow_dash",
+          "path_type",
+          "executable"
+        ],
+        "lineno": 1078,
+        "end_lineno": 1105
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self"
+        ],
+        "lineno": 1107,
+        "end_lineno": 1116
+      },
+      {
+        "name": "coerce_path_result",
+        "args": [
+          "self",
+          "value"
+        ],
+        "lineno": 1118,
+        "end_lineno": 1130
+      },
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 1132,
+        "end_lineno": 1204
+      },
+      {
+        "name": "shell_complete",
+        "args": [
+          "self",
+          "ctx",
+          "param",
+          "incomplete"
+        ],
+        "lineno": 1206,
+        "end_lineno": 1222
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "TupleInfoDict",
+    "lineno": 1225,
+    "end_lineno": 1226,
+    "docstring": "",
+    "methods": []
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "Tuple",
+    "lineno": 1229,
+    "end_lineno": 1279,
+    "docstring": "The default behavior of Click is to apply a type on a value directly.\nThis works well in most cases, except for when `nargs` is set to a fixed\ncount and different types should be used for different it",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "types"
+        ],
+        "lineno": 1243,
+        "end_lineno": 1244
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self"
+        ],
+        "lineno": 1246,
+        "end_lineno": 1250
+      },
+      {
+        "name": "name",
+        "args": [
+          "self"
+        ],
+        "lineno": 1253,
+        "end_lineno": 1254
+      },
+      {
+        "name": "arity",
+        "args": [
+          "self"
+        ],
+        "lineno": 1257,
+        "end_lineno": 1258
+      },
+      {
+        "name": "convert",
+        "args": [
+          "self",
+          "value",
+          "param",
+          "ctx"
+        ],
+        "lineno": 1260,
+        "end_lineno": 1279
+      }
+    ]
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "function",
+    "name": "convert_type",
+    "lineno": 1318,
+    "end_lineno": 1318,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "function",
+    "name": "convert_type",
+    "lineno": 1320,
+    "end_lineno": 1322,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "function",
+    "name": "convert_type",
+    "lineno": 1324,
+    "end_lineno": 1326,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "function",
+    "name": "convert_type",
+    "lineno": 1327,
+    "end_lineno": 1368,
+    "docstring": "Find the most appropriate :class:`ParamType` for the given Python\ntype. If the type isn't provided, it can be inferred from a default\nvalue."
+  },
+  {
+    "module": "src/click/types.py",
+    "kind": "class",
+    "name": "OptionHelpExtra",
+    "lineno": 1404,
+    "end_lineno": 1408,
+    "docstring": "",
+    "methods": []
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "function",
+    "name": "batch",
+    "lineno": 147,
+    "end_lineno": 148,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "function",
+    "name": "augment_usage_errors",
+    "lineno": 152,
+    "end_lineno": 167,
+    "docstring": "Context manager that attaches extra information to exceptions."
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "function",
+    "name": "iter_params_for_processing",
+    "lineno": 170,
+    "end_lineno": 194,
+    "docstring": "Returns all declared parameters in the order they should be processed.\n\nThe declared parameters are re-shuffled depending on the order in which\nthey were invoked, as well as the eagerness of each para"
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "class",
+    "name": "ParameterSource",
+    "lineno": 197,
+    "end_lineno": 233,
+    "docstring": "This is an :class:`~enum.IntEnum` that indicates the source of a\nparameter's value.\n\nUse :meth:`click.Context.get_parameter_source` to get the\nsource for a parameter by name.\n\nMembers are ordered from",
+    "methods": []
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "class",
+    "name": "Context",
+    "lineno": 236,
+    "end_lineno": 980,
+    "docstring": "The context is a special internal object that holds state relevant\nfor the script execution at every single level.  It's normally invisible\nto commands unless they opt-in to getting access to it.\n\nThe",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "command",
+          "parent",
+          "info_name",
+          "obj",
+          "auto_envvar_prefix",
+          "default_map",
+          "terminal_width",
+          "max_content_width",
+          "resilient_parsing",
+          "allow_extra_args",
+          "allow_interspersed_args",
+          "ignore_unknown_options",
+          "help_option_names",
+          "token_normalize_func",
+          "color",
+          "show_default"
+        ],
+        "lineno": 368,
+        "end_lineno": 541
+      },
+      {
+        "name": "protected_args",
+        "args": [
+          "self"
+        ],
+        "lineno": 544,
+        "end_lineno": 553
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self"
+        ],
+        "lineno": 555,
+        "end_lineno": 574
+      },
+      {
+        "name": "__enter__",
+        "args": [
+          "self"
+        ],
+        "lineno": 576,
+        "end_lineno": 579
+      },
+      {
+        "name": "__exit__",
+        "args": [
+          "self",
+          "exc_type",
+          "exc_value",
+          "tb"
+        ],
+        "lineno": 581,
+        "end_lineno": 593
+      },
+      {
+        "name": "scope",
+        "args": [
+          "self",
+          "cleanup"
+        ],
+        "lineno": 596,
+        "end_lineno": 631
+      },
+      {
+        "name": "meta",
+        "args": [
+          "self"
+        ],
+        "lineno": 634,
+        "end_lineno": 659
+      },
+      {
+        "name": "make_formatter",
+        "args": [
+          "self"
+        ],
+        "lineno": 661,
+        "end_lineno": 673
+      },
+      {
+        "name": "with_resource",
+        "args": [
+          "self",
+          "context_manager"
+        ],
+        "lineno": 675,
+        "end_lineno": 702
+      },
+      {
+        "name": "call_on_close",
+        "args": [
+          "self",
+          "f"
+        ],
+        "lineno": 704,
+        "end_lineno": 714
+      },
+      {
+        "name": "close",
+        "args": [
+          "self"
+        ],
+        "lineno": 716,
+        "end_lineno": 721
+      },
+      {
+        "name": "_close_with_exception_info",
+        "args": [
+          "self",
+          "exc_type",
+          "exc_value",
+          "tb"
+        ],
+        "lineno": 723,
+        "end_lineno": 739
+      },
+      {
+        "name": "command_path",
+        "args": [
+          "self"
+        ],
+        "lineno": 742,
+        "end_lineno": 758
+      },
+      {
+        "name": "find_root",
+        "args": [
+          "self"
+        ],
+        "lineno": 760,
+        "end_lineno": 765
+      },
+      {
+        "name": "find_object",
+        "args": [
+          "self",
+          "object_type"
+        ],
+        "lineno": 767,
+        "end_lineno": 777
+      },
+      {
+        "name": "ensure_object",
+        "args": [
+          "self",
+          "object_type"
+        ],
+        "lineno": 779,
+        "end_lineno": 786
+      },
+      {
+        "name": "_default_map_has",
+        "args": [
+          "self",
+          "name"
+        ],
+        "lineno": 788,
+        "end_lineno": 800
+      },
+      {
+        "name": "lookup_default",
+        "args": [
+          "self",
+          "name",
+          "call"
+        ],
+        "lineno": 803,
+        "end_lineno": 805
+      },
+      {
+        "name": "lookup_default",
+        "args": [
+          "self",
+          "name",
+          "call"
+        ],
+        "lineno": 808,
+        "end_lineno": 810
+      },
+      {
+        "name": "lookup_default",
+        "args": [
+          "self",
+          "name",
+          "call"
+        ],
+        "lineno": 812,
+        "end_lineno": 832
+      },
+      {
+        "name": "fail",
+        "args": [
+          "self",
+          "message"
+        ],
+        "lineno": 834,
+        "end_lineno": 840
+      },
+      {
+        "name": "abort",
+        "args": [
+          "self"
+        ],
+        "lineno": 842,
+        "end_lineno": 844
+      },
+      {
+        "name": "exit",
+        "args": [
+          "self",
+          "code"
+        ],
+        "lineno": 846,
+        "end_lineno": 854
+      },
+      {
+        "name": "get_usage",
+        "args": [
+          "self"
+        ],
+        "lineno": 856,
+        "end_lineno": 860
+      },
+      {
+        "name": "get_help",
+        "args": [
+          "self"
+        ],
+        "lineno": 862,
+        "end_lineno": 866
+      },
+      {
+        "name": "_make_sub_context",
+        "args": [
+          "self",
+          "command"
+        ],
+        "lineno": 868,
+        "end_lineno": 874
+      },
+      {
+        "name": "invoke",
+        "args": [],
+        "lineno": 877,
+        "end_lineno": 879
+      },
+      {
+        "name": "invoke",
+        "args": [],
+        "lineno": 882,
+        "end_lineno": 882
+      },
+      {
+        "name": "invoke",
+        "args": [],
+        "lineno": 884,
+        "end_lineno": 934
+      },
+      {
+        "name": "forward",
+        "args": [],
+        "lineno": 936,
+        "end_lineno": 953
+      },
+      {
+        "name": "set_parameter_source",
+        "args": [
+          "self",
+          "name",
+          "source"
+        ],
+        "lineno": 955,
+        "end_lineno": 962
+      },
+      {
+        "name": "get_parameter_source",
+        "args": [
+          "self",
+          "name"
+        ],
+        "lineno": 964,
+        "end_lineno": 980
+      }
+    ]
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "class",
+    "name": "Command",
+    "lineno": 983,
+    "end_lineno": 1676,
+    "docstring": "Commands are the basic building block of command line interfaces in\nClick.  A basic command handles command line parsing and might dispatch\nmore parsing to commands nested below it.\n\n:param name: the ",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "name",
+          "context_settings",
+          "callback",
+          "params",
+          "help",
+          "epilog",
+          "short_help",
+          "options_metavar",
+          "add_help_option",
+          "no_args_is_help",
+          "hidden",
+          "deprecated"
+        ],
+        "lineno": 1059,
+        "end_lineno": 1101
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1103,
+        "end_lineno": 1112
+      },
+      {
+        "name": "__repr__",
+        "args": [
+          "self"
+        ],
+        "lineno": 1114,
+        "end_lineno": 1115
+      },
+      {
+        "name": "get_usage",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1117,
+        "end_lineno": 1124
+      },
+      {
+        "name": "get_params",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1126,
+        "end_lineno": 1180
+      },
+      {
+        "name": "format_usage",
+        "args": [
+          "self",
+          "ctx",
+          "formatter"
+        ],
+        "lineno": 1182,
+        "end_lineno": 1188
+      },
+      {
+        "name": "collect_usage_pieces",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1190,
+        "end_lineno": 1199
+      },
+      {
+        "name": "get_help_option_names",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1201,
+        "end_lineno": 1214
+      },
+      {
+        "name": "get_help_option",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1216,
+        "end_lineno": 1248
+      },
+      {
+        "name": "make_parser",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1250,
+        "end_lineno": 1255
+      },
+      {
+        "name": "get_help",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1257,
+        "end_lineno": 1264
+      },
+      {
+        "name": "get_short_help_str",
+        "args": [
+          "self",
+          "limit"
+        ],
+        "lineno": 1266,
+        "end_lineno": 1280
+      },
+      {
+        "name": "format_help",
+        "args": [
+          "self",
+          "ctx",
+          "formatter"
+        ],
+        "lineno": 1282,
+        "end_lineno": 1299
+      },
+      {
+        "name": "format_help_text",
+        "args": [
+          "self",
+          "ctx",
+          "formatter"
+        ],
+        "lineno": 1301,
+        "end_lineno": 1317
+      },
+      {
+        "name": "format_options",
+        "args": [
+          "self",
+          "ctx",
+          "formatter"
+        ],
+        "lineno": 1319,
+        "end_lineno": 1329
+      },
+      {
+        "name": "format_arguments",
+        "args": [
+          "self",
+          "ctx",
+          "formatter"
+        ],
+        "lineno": 1331,
+        "end_lineno": 1342
+      },
+      {
+        "name": "format_epilog",
+        "args": [
+          "self",
+          "ctx",
+          "formatter"
+        ],
+        "lineno": 1344,
+        "end_lineno": 1351
+      },
+      {
+        "name": "make_context",
+        "args": [
+          "self",
+          "info_name",
+          "args",
+          "parent"
+        ],
+        "lineno": 1353,
+        "end_lineno": 1388
+      },
+      {
+        "name": "parse_args",
+        "args": [
+          "self",
+          "ctx",
+          "args"
+        ],
+        "lineno": 1390,
+        "end_lineno": 1421
+      },
+      {
+        "name": "invoke",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1423,
+        "end_lineno": 1437
+      },
+      {
+        "name": "shell_complete",
+        "args": [
+          "self",
+          "ctx",
+          "incomplete"
+        ],
+        "lineno": 1439,
+        "end_lineno": 1484
+      },
+      {
+        "name": "main",
+        "args": [
+          "self",
+          "args",
+          "prog_name",
+          "complete_var",
+          "standalone_mode"
+        ],
+        "lineno": 1487,
+        "end_lineno": 1494
+      },
+      {
+        "name": "main",
+        "args": [
+          "self",
+          "args",
+          "prog_name",
+          "complete_var",
+          "standalone_mode"
+        ],
+        "lineno": 1497,
+        "end_lineno": 1504
+      },
+      {
+        "name": "main",
+        "args": [
+          "self",
+          "args",
+          "prog_name",
+          "complete_var",
+          "standalone_mode",
+          "windows_expand_args"
+        ],
+        "lineno": 1506,
+        "end_lineno": 1640
+      },
+      {
+        "name": "_main_shell_completion",
+        "args": [
+          "self",
+          "ctx_args",
+          "prog_name",
+          "complete_var"
+        ],
+        "lineno": 1642,
+        "end_lineno": 1672
+      },
+      {
+        "name": "__call__",
+        "args": [
+          "self"
+        ],
+        "lineno": 1674,
+        "end_lineno": 1676
+      }
+    ]
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "class",
+    "name": "_FakeSubclassCheck",
+    "lineno": 1679,
+    "end_lineno": 1684,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "__subclasscheck__",
+        "args": [
+          "cls",
+          "subclass"
+        ],
+        "lineno": 1680,
+        "end_lineno": 1681
+      },
+      {
+        "name": "__instancecheck__",
+        "args": [
+          "cls",
+          "instance"
+        ],
+        "lineno": 1683,
+        "end_lineno": 1684
+      }
+    ]
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "class",
+    "name": "_BaseCommand",
+    "lineno": 1687,
+    "end_lineno": 1691,
+    "docstring": ".. deprecated:: 8.2\n    Will be removed in Click 9.0. Use ``Command`` instead.",
+    "methods": []
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "class",
+    "name": "Group",
+    "lineno": 1694,
+    "end_lineno": 2154,
+    "docstring": "A group is a command that nests other commands (or more groups).\n\n:param name: The name of the group command.\n:param commands: Map names to :class:`Command` objects. Can be a list, which\n    will use ",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "name",
+          "commands",
+          "invoke_without_command",
+          "no_args_is_help",
+          "subcommand_metavar",
+          "chain",
+          "result_callback"
+        ],
+        "lineno": 1753,
+        "end_lineno": 1806
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1808,
+        "end_lineno": 1824
+      },
+      {
+        "name": "add_command",
+        "args": [
+          "self",
+          "cmd",
+          "name"
+        ],
+        "lineno": 1826,
+        "end_lineno": 1834
+      },
+      {
+        "name": "command",
+        "args": [
+          "self",
+          "__func"
+        ],
+        "lineno": 1837,
+        "end_lineno": 1837
+      },
+      {
+        "name": "command",
+        "args": [
+          "self"
+        ],
+        "lineno": 1840,
+        "end_lineno": 1842
+      },
+      {
+        "name": "command",
+        "args": [
+          "self"
+        ],
+        "lineno": 1844,
+        "end_lineno": 1883
+      },
+      {
+        "name": "group",
+        "args": [
+          "self",
+          "__func"
+        ],
+        "lineno": 1886,
+        "end_lineno": 1886
+      },
+      {
+        "name": "group",
+        "args": [
+          "self"
+        ],
+        "lineno": 1889,
+        "end_lineno": 1891
+      },
+      {
+        "name": "group",
+        "args": [
+          "self"
+        ],
+        "lineno": 1893,
+        "end_lineno": 1935
+      },
+      {
+        "name": "result_callback",
+        "args": [
+          "self",
+          "replace"
+        ],
+        "lineno": 1937,
+        "end_lineno": 1980
+      },
+      {
+        "name": "get_command",
+        "args": [
+          "self",
+          "ctx",
+          "cmd_name"
+        ],
+        "lineno": 1982,
+        "end_lineno": 1986
+      },
+      {
+        "name": "list_commands",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1988,
+        "end_lineno": 1990
+      },
+      {
+        "name": "collect_usage_pieces",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 1992,
+        "end_lineno": 1995
+      },
+      {
+        "name": "format_options",
+        "args": [
+          "self",
+          "ctx",
+          "formatter"
+        ],
+        "lineno": 1997,
+        "end_lineno": 1999
+      },
+      {
+        "name": "format_commands",
+        "args": [
+          "self",
+          "ctx",
+          "formatter"
+        ],
+        "lineno": 2001,
+        "end_lineno": 2027
+      },
+      {
+        "name": "parse_args",
+        "args": [
+          "self",
+          "ctx",
+          "args"
+        ],
+        "lineno": 2029,
+        "end_lineno": 2041
+      },
+      {
+        "name": "invoke",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 2043,
+        "end_lineno": 2109
+      },
+      {
+        "name": "resolve_command",
+        "args": [
+          "self",
+          "ctx",
+          "args"
+        ],
+        "lineno": 2111,
+        "end_lineno": 2135
+      },
+      {
+        "name": "shell_complete",
+        "args": [
+          "self",
+          "ctx",
+          "incomplete"
+        ],
+        "lineno": 2137,
+        "end_lineno": 2154
+      }
+    ]
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "class",
+    "name": "_MultiCommand",
+    "lineno": 2157,
+    "end_lineno": 2161,
+    "docstring": ".. deprecated:: 8.2\n    Will be removed in Click 9.0. Use ``Group`` instead.",
+    "methods": []
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "class",
+    "name": "CommandCollection",
+    "lineno": 2164,
+    "end_lineno": 2219,
+    "docstring": "A :class:`Group` that looks up subcommands on other groups. If a command\nis not found on this group, each registered source is checked in order.\nParameters on a source are not added to this group, and",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "name",
+          "sources"
+        ],
+        "lineno": 2182,
+        "end_lineno": 2190
+      },
+      {
+        "name": "add_source",
+        "args": [
+          "self",
+          "group"
+        ],
+        "lineno": 2192,
+        "end_lineno": 2194
+      },
+      {
+        "name": "get_command",
+        "args": [
+          "self",
+          "ctx",
+          "cmd_name"
+        ],
+        "lineno": 2196,
+        "end_lineno": 2211
+      },
+      {
+        "name": "list_commands",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 2213,
+        "end_lineno": 2219
+      }
+    ]
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "class",
+    "name": "Parameter",
+    "lineno": 2232,
+    "end_lineno": 3038,
+    "docstring": "A parameter to a command comes in two versions: they are either\n:class:`Option`\\s or :class:`Argument`\\s.  Other subclasses are currently\nnot supported by design as some of the internals for parsing a",
+    "methods": [
+      {
+        "name": "__init_subclass__",
+        "args": [
+          "cls"
+        ],
+        "lineno": 2383,
+        "end_lineno": 2395
+      },
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "param_decls",
+          "type",
+          "required",
+          "default",
+          "callback",
+          "nargs",
+          "multiple",
+          "metavar",
+          "expose_value",
+          "is_eager",
+          "envvar",
+          "shell_complete",
+          "deprecated",
+          "help"
+        ],
+        "lineno": 2397,
+        "end_lineno": 2476
+      },
+      {
+        "name": "_hide_unset",
+        "args": [
+          "value"
+        ],
+        "lineno": 2479,
+        "end_lineno": 2484
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self"
+        ],
+        "lineno": 2486,
+        "end_lineno": 2510
+      },
+      {
+        "name": "__repr__",
+        "args": [
+          "self"
+        ],
+        "lineno": 2512,
+        "end_lineno": 2513
+      },
+      {
+        "name": "_parse_decls",
+        "args": [
+          "self",
+          "decls",
+          "expose_value"
+        ],
+        "lineno": 2516,
+        "end_lineno": 2518
+      },
+      {
+        "name": "_check_name_is_usable",
+        "args": [
+          "self",
+          "name",
+          "decls"
+        ],
+        "lineno": 2520,
+        "end_lineno": 2555
+      },
+      {
+        "name": "spec",
+        "args": [
+          "self"
+        ],
+        "lineno": 2558,
+        "end_lineno": 2571
+      },
+      {
+        "name": "human_readable_name",
+        "args": [
+          "self"
+        ],
+        "lineno": 2574,
+        "end_lineno": 2591
+      },
+      {
+        "name": "get_help_spec",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 2593,
+        "end_lineno": 2606
+      },
+      {
+        "name": "make_metavar",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 2608,
+        "end_lineno": 2620
+      },
+      {
+        "name": "get_default",
+        "args": [
+          "self",
+          "ctx",
+          "call"
+        ],
+        "lineno": 2623,
+        "end_lineno": 2625
+      },
+      {
+        "name": "get_default",
+        "args": [
+          "self",
+          "ctx",
+          "call"
+        ],
+        "lineno": 2628,
+        "end_lineno": 2630
+      },
+      {
+        "name": "get_default",
+        "args": [
+          "self",
+          "ctx",
+          "call"
+        ],
+        "lineno": 2632,
+        "end_lineno": 2663
+      },
+      {
+        "name": "add_to_parser",
+        "args": [
+          "self",
+          "parser",
+          "ctx"
+        ],
+        "lineno": 2666,
+        "end_lineno": 2666
+      },
+      {
+        "name": "consume_value",
+        "args": [
+          "self",
+          "ctx",
+          "opts"
+        ],
+        "lineno": 2668,
+        "end_lineno": 2714
+      },
+      {
+        "name": "type_cast_value",
+        "args": [
+          "self",
+          "ctx",
+          "value"
+        ],
+        "lineno": 2716,
+        "end_lineno": 2770
+      },
+      {
+        "name": "value_is_missing",
+        "args": [
+          "self",
+          "value"
+        ],
+        "lineno": 2772,
+        "end_lineno": 2788
+      },
+      {
+        "name": "process_value",
+        "args": [
+          "self",
+          "ctx",
+          "value"
+        ],
+        "lineno": 2790,
+        "end_lineno": 2850
+      },
+      {
+        "name": "resolve_envvar_value",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 2852,
+        "end_lineno": 2895
+      },
+      {
+        "name": "value_from_envvar",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 2897,
+        "end_lineno": 2911
+      },
+      {
+        "name": "handle_parse_result",
+        "args": [
+          "self",
+          "ctx",
+          "opts",
+          "args"
+        ],
+        "lineno": 2913,
+        "end_lineno": 2999
+      },
+      {
+        "name": "get_help_record",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3001,
+        "end_lineno": 3002
+      },
+      {
+        "name": "get_usage_pieces",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3004,
+        "end_lineno": 3005
+      },
+      {
+        "name": "get_error_hint",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3007,
+        "end_lineno": 3015
+      },
+      {
+        "name": "shell_complete",
+        "args": [
+          "self",
+          "ctx",
+          "incomplete"
+        ],
+        "lineno": 3017,
+        "end_lineno": 3038
+      }
+    ]
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "class",
+    "name": "Option",
+    "lineno": 3041,
+    "end_lineno": 3871,
+    "docstring": "Options are usually optional values on the command line and\nhave some extra features that arguments don't have.\n\nAll other parameters are passed onwards to the parameter constructor.\n\n:param show_defa",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "param_decls",
+          "show_default",
+          "prompt",
+          "confirmation_prompt",
+          "prompt_required",
+          "hide_input",
+          "is_flag",
+          "flag_value",
+          "multiple",
+          "count",
+          "allow_from_autoenv",
+          "type",
+          "help",
+          "hidden",
+          "show_choices",
+          "show_envvar",
+          "deprecated"
+        ],
+        "lineno": 3133,
+        "end_lineno": 3208
+      },
+      {
+        "name": "is_bool_flag",
+        "args": [
+          "self"
+        ],
+        "lineno": 3211,
+        "end_lineno": 3217
+      },
+      {
+        "name": "flag_activation_value",
+        "args": [
+          "self"
+        ],
+        "lineno": 3220,
+        "end_lineno": 3230
+      },
+      {
+        "name": "_infer_flag_kind",
+        "args": [
+          "self",
+          "is_flag",
+          "flag_value"
+        ],
+        "lineno": 3232,
+        "end_lineno": 3263
+      },
+      {
+        "name": "_pick_type",
+        "args": [
+          "self",
+          "type_arg",
+          "flag_value",
+          "count",
+          "is_flag"
+        ],
+        "lineno": 3265,
+        "end_lineno": 3302
+      },
+      {
+        "name": "_resolve_lazy_default",
+        "args": [
+          "self",
+          "value"
+        ],
+        "lineno": 3304,
+        "end_lineno": 3326
+      },
+      {
+        "name": "_validate",
+        "args": [
+          "self",
+          "prompt",
+          "deprecated"
+        ],
+        "lineno": 3328,
+        "end_lineno": 3348
+      },
+      {
+        "name": "to_info_dict",
+        "args": [
+          "self"
+        ],
+        "lineno": 3350,
+        "end_lineno": 3370
+      },
+      {
+        "name": "get_default",
+        "args": [
+          "self",
+          "ctx",
+          "call"
+        ],
+        "lineno": 3372,
+        "end_lineno": 3402
+      },
+      {
+        "name": "get_error_hint",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3404,
+        "end_lineno": 3412
+      },
+      {
+        "name": "_check_name_is_normalized",
+        "args": [
+          "self",
+          "name",
+          "decls"
+        ],
+        "lineno": 3414,
+        "end_lineno": 3432
+      },
+      {
+        "name": "_parse_decls",
+        "args": [
+          "self",
+          "decls",
+          "expose_value"
+        ],
+        "lineno": 3434,
+        "end_lineno": 3499
+      },
+      {
+        "name": "add_to_parser",
+        "args": [
+          "self",
+          "parser",
+          "ctx"
+        ],
+        "lineno": 3501,
+        "end_lineno": 3541
+      },
+      {
+        "name": "get_help_spec",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3543,
+        "end_lineno": 3572
+      },
+      {
+        "name": "get_help_record",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3574,
+        "end_lineno": 3597
+      },
+      {
+        "name": "get_help_extra",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3599,
+        "end_lineno": 3680
+      },
+      {
+        "name": "prompt_for_value",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3682,
+        "end_lineno": 3729
+      },
+      {
+        "name": "resolve_envvar_value",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3731,
+        "end_lineno": 3753
+      },
+      {
+        "name": "value_from_envvar",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3755,
+        "end_lineno": 3801
+      },
+      {
+        "name": "consume_value",
+        "args": [
+          "self",
+          "ctx",
+          "opts"
+        ],
+        "lineno": 3803,
+        "end_lineno": 3857
+      },
+      {
+        "name": "process_value",
+        "args": [
+          "self",
+          "ctx",
+          "value"
+        ],
+        "lineno": 3859,
+        "end_lineno": 3871
+      }
+    ]
+  },
+  {
+    "module": "src/click/core.py",
+    "kind": "class",
+    "name": "Argument",
+    "lineno": 3874,
+    "end_lineno": 3994,
+    "docstring": "Arguments are positional parameters to a command.  They generally\nprovide fewer features than options but can have infinite ``nargs``\nand are required by default.\n\nAll parameters are passed onwards to",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "param_decls",
+          "required",
+          "help"
+        ],
+        "lineno": 3889,
+        "end_lineno": 3909
+      },
+      {
+        "name": "spec",
+        "args": [
+          "self"
+        ],
+        "lineno": 3912,
+        "end_lineno": 3922
+      },
+      {
+        "name": "make_metavar",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3924,
+        "end_lineno": 3941
+      },
+      {
+        "name": "_parse_decls",
+        "args": [
+          "self",
+          "decls",
+          "expose_value"
+        ],
+        "lineno": 3943,
+        "end_lineno": 3962
+      },
+      {
+        "name": "get_usage_pieces",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3964,
+        "end_lineno": 3965
+      },
+      {
+        "name": "get_help_spec",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3967,
+        "end_lineno": 3973
+      },
+      {
+        "name": "get_help_record",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3975,
+        "end_lineno": 3986
+      },
+      {
+        "name": "get_error_hint",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 3988,
+        "end_lineno": 3991
+      },
+      {
+        "name": "add_to_parser",
+        "args": [
+          "self",
+          "parser",
+          "ctx"
+        ],
+        "lineno": 3993,
+        "end_lineno": 3994
+      }
+    ]
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "pass_context",
+    "lineno": 24,
+    "end_lineno": 32,
+    "docstring": "Marks a callback as wanting to receive the current context\nobject as first argument."
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "pass_obj",
+    "lineno": 35,
+    "end_lineno": 44,
+    "docstring": "Similar to :func:`pass_context`, but only pass the object on the\ncontext onwards (:attr:`Context.obj`).  This is useful if that object\nrepresents the state of a nested system."
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "make_pass_decorator",
+    "lineno": 47,
+    "end_lineno": 93,
+    "docstring": "Given an object type this creates a decorator that will work\nsimilar to :func:`pass_obj` but instead of passing the object of the\ncurrent context, it will find the innermost context of type\n:func:`obj"
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "pass_meta_key",
+    "lineno": 96,
+    "end_lineno": 126,
+    "docstring": "Create a decorator that passes a key from\n:attr:`click.Context.meta` as the first argument to the decorated\nfunction.\n\n:param key: Key in ``Context.meta`` to pass.\n:param doc_description: Description "
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "command",
+    "lineno": 134,
+    "end_lineno": 134,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "command",
+    "lineno": 140,
+    "end_lineno": 144,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "command",
+    "lineno": 149,
+    "end_lineno": 154,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "command",
+    "lineno": 159,
+    "end_lineno": 161,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "command",
+    "lineno": 164,
+    "end_lineno": 251,
+    "docstring": "Creates a new :class:`Command` and uses the decorated function as\ncallback.  This will also automatically attach all decorated\n:func:`option`\\s and :func:`argument`\\s as parameters to the command.\n\nTh"
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "group",
+    "lineno": 259,
+    "end_lineno": 259,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "group",
+    "lineno": 265,
+    "end_lineno": 269,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "group",
+    "lineno": 274,
+    "end_lineno": 279,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "group",
+    "lineno": 284,
+    "end_lineno": 286,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "group",
+    "lineno": 289,
+    "end_lineno": 307,
+    "docstring": "Creates a new :class:`Group` with a function as callback.  This\nworks otherwise the same as :func:`command` just that the `cls`\nparameter is set to :class:`Group`.\n\n.. versionchanged:: 8.1\n    This de"
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "argument",
+    "lineno": 320,
+    "end_lineno": 345,
+    "docstring": "Attaches an argument to the command.  All positional arguments are\npassed as parameter declarations to :class:`Argument`; all keyword\narguments are forwarded unchanged (except ``cls``).\nThis is equiva"
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "option",
+    "lineno": 348,
+    "end_lineno": 373,
+    "docstring": "Attaches an option to the command.  All positional arguments are\npassed as parameter declarations to :class:`Option`; all keyword\narguments are forwarded unchanged (except ``cls``).\nThis is equivalent"
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "confirmation_option",
+    "lineno": 376,
+    "end_lineno": 397,
+    "docstring": "Add a ``--yes`` option which shows a prompt before continuing if\nnot passed. If the prompt is declined, the program will exit.\n\n:param param_decls: One or more option names. Defaults to the single\n   "
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "password_option",
+    "lineno": 400,
+    "end_lineno": 414,
+    "docstring": "Add a ``--password`` option which prompts for a password, hiding\ninput and asking to enter the value again for confirmation.\n\n:param param_decls: One or more option names. Defaults to the single\n    v"
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "version_option",
+    "lineno": 417,
+    "end_lineno": 552,
+    "docstring": "Add a ``--version`` option which immediately prints the version\nnumber and exits the program.\n\nIf ``version`` is not provided, Click will try to detect it using\n:func:`importlib.metadata.version` to g"
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "custom_version_option",
+    "lineno": 555,
+    "end_lineno": 594,
+    "docstring": "Add a ``--version`` option whose output is produced by ``callback``.\n\nThis is the customizable companion to :func:`version_option`. Where\n:func:`version_option` is intentionally limited to a fixed mes"
+  },
+  {
+    "module": "src/click/decorators.py",
+    "kind": "function",
+    "name": "help_option",
+    "lineno": 597,
+    "end_lineno": 621,
+    "docstring": "Pre-configured ``--help`` option which immediately prints the help page\nand exits the program.\n\n:param param_decls: One or more option names. Defaults to the single\n    value ``\"--help\"``.\n:param kwar"
+  },
+  {
+    "module": "src/click/formatting.py",
+    "kind": "function",
+    "name": "measure_table",
+    "lineno": 14,
+    "end_lineno": 21,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/formatting.py",
+    "kind": "function",
+    "name": "iter_rows",
+    "lineno": 24,
+    "end_lineno": 28,
+    "docstring": ""
+  },
+  {
+    "module": "src/click/formatting.py",
+    "kind": "function",
+    "name": "wrap_text",
+    "lineno": 31,
+    "end_lineno": 116,
+    "docstring": "A helper function that intelligently wraps text.  By default, it\nassumes that it operates on a single paragraph of text but if the\n`preserve_paragraphs` parameter is provided it will intelligently\nhan"
+  },
+  {
+    "module": "src/click/formatting.py",
+    "kind": "class",
+    "name": "HelpFormatter",
+    "lineno": 119,
+    "end_lineno": 308,
+    "docstring": "This class helps with formatting text-based help pages.  It's\nusually just needed for very special internal cases, but it's also\nexposed so that developers can write their own fancy outputs.\n\nAt prese",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "indent_increment",
+          "width",
+          "max_width"
+        ],
+        "lineno": 136,
+        "end_lineno": 153
+      },
+      {
+        "name": "write",
+        "args": [
+          "self",
+          "string"
+        ],
+        "lineno": 155,
+        "end_lineno": 157
+      },
+      {
+        "name": "indent",
+        "args": [
+          "self"
+        ],
+        "lineno": 159,
+        "end_lineno": 161
+      },
+      {
+        "name": "dedent",
+        "args": [
+          "self"
+        ],
+        "lineno": 163,
+        "end_lineno": 165
+      },
+      {
+        "name": "write_usage",
+        "args": [
+          "self",
+          "prog",
+          "args",
+          "prefix"
+        ],
+        "lineno": 167,
+        "end_lineno": 211
+      },
+      {
+        "name": "write_heading",
+        "args": [
+          "self",
+          "heading"
+        ],
+        "lineno": 213,
+        "end_lineno": 215
+      },
+      {
+        "name": "write_paragraph",
+        "args": [
+          "self"
+        ],
+        "lineno": 217,
+        "end_lineno": 220
+      },
+      {
+        "name": "write_text",
+        "args": [
+          "self",
+          "text"
+        ],
+        "lineno": 222,
+        "end_lineno": 236
+      },
+      {
+        "name": "write_dl",
+        "args": [
+          "self",
+          "rows",
+          "col_max",
+          "col_spacing"
+        ],
+        "lineno": 238,
+        "end_lineno": 280
+      },
+      {
+        "name": "section",
+        "args": [
+          "self",
+          "name"
+        ],
+        "lineno": 283,
+        "end_lineno": 295
+      },
+      {
+        "name": "indentation",
+        "args": [
+          "self"
+        ],
+        "lineno": 298,
+        "end_lineno": 304
+      },
+      {
+        "name": "getvalue",
+        "args": [
+          "self"
+        ],
+        "lineno": 306,
+        "end_lineno": 308
+      }
+    ]
+  },
+  {
+    "module": "src/click/formatting.py",
+    "kind": "function",
+    "name": "join_options",
+    "lineno": 311,
+    "end_lineno": 329,
+    "docstring": "Given a list of option strings this joins them in the most appropriate\nway and returns them in the form ``(formatted_string,\nany_prefix_is_slash)`` where the second item in the tuple is a flag that\nin"
+  },
+  {
+    "module": "src/click/parser.py",
+    "kind": "class",
+    "name": "_Option",
+    "lineno": 127,
+    "end_lineno": 182,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "obj",
+          "opts",
+          "dest",
+          "action",
+          "nargs",
+          "const"
+        ],
+        "lineno": 128,
+        "end_lineno": 163
+      },
+      {
+        "name": "takes_value",
+        "args": [
+          "self"
+        ],
+        "lineno": 166,
+        "end_lineno": 167
+      },
+      {
+        "name": "process",
+        "args": [
+          "self",
+          "value",
+          "state"
+        ],
+        "lineno": 169,
+        "end_lineno": 182
+      }
+    ]
+  },
+  {
+    "module": "src/click/parser.py",
+    "kind": "class",
+    "name": "_Argument",
+    "lineno": 185,
+    "end_lineno": 213,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "obj",
+          "dest",
+          "nargs"
+        ],
+        "lineno": 186,
+        "end_lineno": 189
+      },
+      {
+        "name": "process",
+        "args": [
+          "self",
+          "value",
+          "state"
+        ],
+        "lineno": 191,
+        "end_lineno": 213
+      }
+    ]
+  },
+  {
+    "module": "src/click/parser.py",
+    "kind": "class",
+    "name": "_ParsingState",
+    "lineno": 216,
+    "end_lineno": 221,
+    "docstring": "",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "rargs"
+        ],
+        "lineno": 217,
+        "end_lineno": 221
+      }
+    ]
+  },
+  {
+    "module": "src/click/parser.py",
+    "kind": "class",
+    "name": "_OptionParser",
+    "lineno": 224,
+    "end_lineno": 500,
+    "docstring": "The option parser is an internal class that is ultimately used to\nparse options and arguments.  It's modelled after optparse and brings\na similar but vastly simplified API.  It should generally not be",
+    "methods": [
+      {
+        "name": "__init__",
+        "args": [
+          "self",
+          "ctx"
+        ],
+        "lineno": 241,
+        "end_lineno": 263
+      },
+      {
+        "name": "add_option",
+        "args": [
+          "self",
+          "obj",
+          "opts",
+          "dest",
+          "action",
+          "nargs",
+          "const"
+        ],
+        "lineno": 265,
+        "end_lineno": 288
+      },
+      {
+        "name": "add_argument",
+        "args": [
+          "self",
+          "obj",
+          "dest",
+          "nargs"
+        ],
+        "lineno": 290,
+        "end_lineno": 296
+      },
+      {
+        "name": "parse_args",
+        "args": [
+          "self",
+          "args"
+        ],
+        "lineno": 298,
+        "end_lineno": 314
+      },
+      {
+        "name": "_process_args_for_args",
+        "args": [
+          "self",
+          "state"
+        ],
+        "lineno": 316,
+        "end_lineno": 325
+      },
+      {
+        "name": "_process_args_for_options",
+        "args": [
+          "self",
+          "state"
+        ],
+        "lineno": 327,
+        "end_lineno": 341
+      },
+      {
+        "name": "_match_long_opt",
+        "args": [
+          "self",
+          "opt",
+          "explicit_value",
+          "state"
+        ],
+        "lineno": 363,
+        "end_lineno": 388
+      },
+      {
+        "name": "_match_short_opt",
+        "args": [
+          "self",
+          "arg",
+          "state"
+        ],
+        "lineno": 390,
+        "end_lineno": 428
+      },
+      {
+        "name": "_get_value_from_state",
+        "args": [
+          "self",
+          "option_name",
+          "option",
+          "state"
+        ],
+        "lineno": 430,
+        "end_lineno": 468
+      },
+      {
+        "name": "_process_opts",
+        "args": [
+          "self",
+          "arg",
+          "state"
+        ],
+        "lineno": 470,
+        "end_lineno": 500
+      }
+    ]
+  }
+]

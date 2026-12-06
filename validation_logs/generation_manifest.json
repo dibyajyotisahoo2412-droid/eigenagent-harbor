@@ -1,0 +1,42 @@
+[
+  {
+    "task_id": "click-intrange-step",
+    "target_module": "src/click/types.py",
+    "target_symbol": "IntRange",
+    "difficulty": "medium",
+    "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "anti_leakage_passed": true
+  },
+  {
+    "task_id": "click-option-mutex",
+    "target_module": "src/click/core.py",
+    "target_symbol": "Option",
+    "difficulty": "hard",
+    "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "anti_leakage_passed": true
+  },
+  {
+    "task_id": "click-choice-aliases",
+    "target_module": "src/click/types.py",
+    "target_symbol": "Choice",
+    "difficulty": "medium",
+    "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "anti_leakage_passed": true
+  },
+  {
+    "task_id": "click-context-breadcrumb",
+    "target_module": "src/click/core.py",
+    "target_symbol": "Context",
+    "difficulty": "easy",
+    "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "anti_leakage_passed": true
+  },
+  {
+    "task_id": "click-envvar-prefix-order",
+    "target_module": "src/click/core.py",
+    "target_symbol": "Parameter",
+    "difficulty": "medium",
+    "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "anti_leakage_passed": true
+  }
+]

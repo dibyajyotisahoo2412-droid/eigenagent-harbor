@@ -1,0 +1,26 @@
+version = "1.0"
+
+[metadata]
+author_name = "Dibyajyoti Sahoo (Team EigenAgent)"
+author_email = "dibyajyoti@eigenagent.ai"
+difficulty = "medium"
+difficulty_explanation = "Support ordered fallback prefixes when resolving parameter values from environment variables."
+category = "feature-development"
+tags = ["python", "click", "envvar", "configuration"]
+repository = "https://github.com/pallets/click"
+base_commit = "08b803cf32ceb2ae6a772c62d5da42757a897d44"
+license = "BSD-3-Clause"
+target_module = "src/click/core.py"
+target_symbol = "Parameter"
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
